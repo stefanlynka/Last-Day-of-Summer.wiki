@@ -6,8 +6,7 @@ Welcome to the Last-Day-of-Summer wiki!
 The friends you meet along the way have their **names, stats, and appearance randomly generated**!
 ![Character Creation](https://s0.gifyu.com/images/Character-Creation5.gif)
 
-
-You'll have to choose which way through town you'll traverse, and keep in mind, **The map is different every game!** Keep in mind, different tiles have a different encounters! Sneak into a house and you might find more friends or a pantry to raid, but you might also run into a parent, who could send someone home. Be careful!
+You'll travel through a new, **randomly generated map** every game! And keep in mind, different tiles have a different encounters, so choose your path carefully! Sneak into a house and you might find more friends or a pantry to raid, but you might also run into a parent, who could send someone home. Be careful!
 ![Map](https://s0.gifyu.com/images/Map250c6151cacc3323a.gif)
 
 
